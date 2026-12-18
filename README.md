@@ -51,11 +51,11 @@ Create a `.env` file in the repository root:
 ```
 OPENAI_API_KEY=...
 CODA_API_KEY=...
+EMAIL_SIGNATURE=Your Name, Your Title, your phone number   # optional
 ```
 
 Also edit these hard-coded values for your own setup:
 
-- `agents/schedule.py`: the email signature (name, title, phone) in the scheduling agent's backstory.
 - `tools/google_calendar_tool.py`: the Google Calendar appointment schedule ID and booking link.
 - `tools/coda_tool.py`: the Coda doc, page and table IDs (`DOC_ID`, `PAGE_ID`, `INVENTORY_TABLES`).
 
@@ -104,4 +104,4 @@ Checked by reading all of the code and attempting a fresh install on 2026-12-18.
 - Replace `gmail.json` with a real Gmail read (and mark processed leads).
 - Add a human-approval step before any email is sent.
 - Fix and freeze the dependencies, or port to a current CrewAI.
-- Move the signature, IDs and booking link out of the code into configuration.
+- Move the IDs and booking link out of the code into configuration.
