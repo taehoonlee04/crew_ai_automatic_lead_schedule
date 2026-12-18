@@ -69,7 +69,7 @@ From the repository root (the modules import `agents`, `tasks` and `tools` as to
 python crew_script.py
 ```
 
-Python 3.10 to 3.12 is the range the pinned CrewAI version supports. This command has not been run end to end in the current setup; see the next section.
+The Python version this was originally run on is not recorded here. This command has not been run end to end in the current setup; see the next section.
 
 ### Google Calendar authorization (optional)
 
